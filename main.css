@@ -1,0 +1,164 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Poppins;
+}
+
+ul,
+ol,
+li {
+    list-style-type: none;
+}
+
+a {
+    text-decoration: none;
+}
+
+body {
+    background: #f3f3f3;
+    padding-top: 50px;
+
+    background: url(bg.svg);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: 100%;
+}
+
+
+@media (max-width: 768px) {}
+
+nav {
+    position: fixed;
+    height: 50px;
+    width: 100%;
+    left: 0;
+    top: 0;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background: transparent;
+    box-shadow: 0 0 20px rgba(0 0 0 / 15%);
+}
+
+nav .logo {}
+
+nav .logo img {
+    width: 150px;
+    height: auto;
+}
+
+nav .links {
+    height: 100%;
+}
+
+nav .links>ul {
+    display: flex;
+    align-items: center;
+}
+
+nav .links>ul>li>a {
+    display: inline-block;
+    padding: 10px;
+}
+
+nav .links a:hover {
+    background: #00f;
+    color: white;
+    transition: .2s ease;
+}
+
+nav .dropdown {
+    position: relative;
+}
+
+nav .dropdown:hover .dropdown_content {
+    pointer-events: auto;
+    opacity: 1;
+    transform: translateY(0px);
+}
+
+.dropdown .dropdown_content {
+    position: absolute;
+    width: max-content;
+    pointer-events: none;
+    opacity: 0;
+    transition: .3s ease;
+    transform: translateY(20px);
+}
+
+.dropdown_content ul li a {
+    display: flex;
+    background-color: rgb(248, 248, 248);
+    border-radius: 5px;
+    ;
+    padding: 10px 12px;
+    margin-bottom: 5px;
+}
+
+.dropdown_content ul li a img {
+    margin-right: 10px;
+    height: 35px;
+    width: 35px;
+    flex-shrink: 0;
+}
+
+.dropdown_content ul li a span {
+    flex-shrink: 0;
+}
+
+
+
+
+
+.main_interface {
+    text-align: center;
+
+}
+
+.main_interface h1 {
+    font-size: 4rem;
+    text-align: center;
+    color: white;
+}
+
+
+.get_start_button {
+    display: inline-block;
+    background: rgba(39, 0, 212, 0.301);
+    border-radius: 7px;
+    padding: 10px 13px;
+    font-weight: bolder;
+    color: white;
+}
+
+.main_interface p {
+    font-size: 1.7rem;
+    padding: 20px 15px;
+}
+
+
+
+
+.control_opt {
+    display: flex;
+    justify-content: center;
+    padding: 20px 0px;
+}
+
+.control_opt .control_btn {
+    display: flex;
+    align-items: center;
+    margin: 0px 8px;
+}
+
+.control_btn img {
+    height: 35px;
+    width: 35px;
+}
+
+.interface_container p {
+    color: white;
+    padding: 20px 30px;
+}
